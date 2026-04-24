@@ -1,0 +1,50 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    background-color: #FAFAFA;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    color: #111111;
+    overflow: hidden;
+}
+
+/* Main container using CSS Grid for perfect centering */
+main {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Typography */
+h1 {
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    text-align: center;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    h1 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+        letter-spacing: -0.01em;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: clamp(2rem, 12vw, 3rem);
+    }
+}
